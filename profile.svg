@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 228" width="1080" height="228" role="img" aria-labelledby="title">
+  <title id="title">Sakib Momin — Machine learning and full-stack development</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="0.3">
+      <stop stop-color="#0b1729"/><stop offset="1" stop-color="#103549"/>
+    </linearGradient>
+    <linearGradient id="line">
+      <stop stop-color="#399DEE" stop-opacity="0"/><stop offset=".32" stop-color="#54b6ff"/><stop offset=".74" stop-color="#67f2d2"/><stop offset="1" stop-color="#50c7dd"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.2" fill="#b2e8ef" opacity=".2"/>
+    </pattern>
+    <clipPath id="edge"><rect width="1080" height="228" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="1080" height="228" fill="url(#bg)"/>
+    <rect x="618" width="462" height="228" fill="url(#grid)"/>
+    <g fill="none" stroke="url(#line)" stroke-width="1.55">
+      <path opacity="1.000" d="M590 106 C680 106 705 215 810 104 S953 -20 1120 117"/>
+      <path opacity="0.975" d="M590 111 C680 111 705 209 810 107 S953 -14 1120 112"/>
+      <path opacity="0.950" d="M590 116 C680 116 705 203 810 110 S953 -8 1120 107"/>
+      <path opacity="0.925" d="M590 121 C680 121 705 197 810 113 S953 -2 1120 102"/>
+      <path opacity="0.900" d="M590 126 C680 126 705 191 810 116 S953 4 1120 97"/>
+      <path opacity="0.875" d="M590 131 C680 131 705 185 810 119 S953 10 1120 92"/>
+      <path opacity="0.850" d="M590 136 C680 136 705 179 810 122 S953 16 1120 87"/>
+      <path opacity="0.825" d="M590 141 C680 141 705 173 810 125 S953 22 1120 82"/>
+      <path opacity="0.800" d="M590 146 C680 146 705 167 810 128 S953 28 1120 77"/>
+      <path opacity="0.775" d="M590 151 C680 151 705 161 810 131 S953 34 1120 72"/>
+      <path opacity="0.750" d="M590 156 C680 156 705 155 810 134 S953 40 1120 67"/>
+      <path opacity="0.725" d="M590 161 C680 161 705 149 810 137 S953 46 1120 62"/>
+      <path opacity="0.700" d="M590 166 C680 166 705 143 810 140 S953 52 1120 57"/>
+      <path opacity="0.675" d="M590 171 C680 171 705 137 810 143 S953 58 1120 52"/>
+      <path opacity="0.650" d="M590 176 C680 176 705 131 810 146 S953 64 1120 47"/>
+      <path opacity="0.625" d="M590 181 C680 181 705 125 810 149 S953 70 1120 42"/>
+      <path opacity="0.600" d="M590 186 C680 186 705 119 810 152 S953 76 1120 37"/>
+      <path opacity="0.575" d="M590 191 C680 191 705 113 810 155 S953 82 1120 32"/>
+      <path opacity="0.550" d="M590 196 C680 196 705 107 810 158 S953 88 1120 27"/>
+      <path opacity="0.525" d="M590 201 C680 201 705 101 810 161 S953 94 1120 22"/>
+      <path opacity="0.500" d="M590 206 C680 206 705 95 810 164 S953 100 1120 17"/>
+      <path opacity="0.475" d="M590 211 C680 211 705 89 810 167 S953 106 1120 12"/>
+      <path opacity="0.450" d="M590 216 C680 216 705 83 810 170 S953 112 1120 7"/>
+      <path opacity="0.425" d="M590 221 C680 221 705 77 810 173 S953 118 1120 2"/>
+      <path opacity="0.400" d="M590 226 C680 226 705 71 810 176 S953 124 1120 -3"/>
+    </g>
+    <g fill="#6ef1d3">
+      <circle cx="810" cy="104" r="5"/><circle cx="810" cy="104" r="11" stroke="#6ef1d3" fill="none" opacity=".6"/>
+      <rect x="50" y="46" width="44" height="5" rx="2.5"/>
+    </g>
+    <g font-family="-apple-system, BlinkMacSystemFont, Arial, sans-serif">
+      <text x="46" y="126" font-size="76" letter-spacing="-3" font-weight="700" fill="#f6faff">Sakib Momin</text>
+      <text x="50" y="177" font-size="26" fill="#c0dfeb">Machine learning<tspan fill="#6ef1d3"> / </tspan>Full-stack development</text>
+    </g>
+  </g>
+</svg>
