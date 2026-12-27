@@ -21,7 +21,7 @@ I’m a final-year Computer Science and Engineering student specializing in AI a
 <p>My team built a dashboard that explains business risk with SHAP. Our model flagged <strong>71 of 86 distress cases</strong> in a test set of 1,000 synthetic businesses.</p>
 <p>Try changing a startup’s monthly spending and funding to see how long its cash lasts.</p>
 <p><code>Python</code> <code>XGBoost</code> <code>FastAPI</code> <code>React</code></p>
-<p><a href="https://sakib-project-demos.vercel.app/bizguard/"><strong>Runway demo ↗</strong></a> · <a href="https://github.com/sakzzzzzz/bizguard-ai">StartGuard AI source</a></p>
+<p><a href="https://sakib-project-demos.vercel.app/bizguard/"><strong>Runway demo ↗</strong></a> · <a href="https://github.com/sakibmomin/bizguard-ai">StartGuard AI source</a></p>
 </td>
 <td width="50%" valign="top">
 <h3>Canteen Copilot</h3>
@@ -43,4 +43,4 @@ I’m a final-year Computer Science and Engineering student specializing in AI a
 
 ## GitHub activity
 
-[![Public contributions, active days, longest streak and most-used project languages](https://sakib-project-demos.vercel.app/api/activity)](https://github.com/sakzzzzzz?tab=repositories)
+[![Public contributions, active days, longest streak and most-used project languages](https://sakib-project-demos.vercel.app/api/activity)](https://github.com/sakibmomin?tab=repositories)
