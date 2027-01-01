@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" fill="none" font-family="Helvetica Neue,Arial,sans-serif">
+  <title>SmartBUS school bus on a five-stop route</title>
+  <defs>
+    <linearGradient id="sky" x2=".9" y2="1"><stop stop-color="#a8e0ff"/><stop offset="1" stop-color="#5187ed"/></linearGradient>
+    <linearGradient id="yellow" x2=".2" y2="1"><stop stop-color="#ffdf57"/><stop offset="1" stop-color="#ffae16"/></linearGradient>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="225%"><feDropShadow dx="1" dy="12" stdDeviation="13" flood-color="#123467" flood-opacity=".22"/></filter>
+    <pattern id="blocks" width="155" height="120" patternUnits="userSpaceOnUse" patternTransform="rotate(18)">
+      <rect width="155" height="120" fill="#fcfdfb"/>
+      <path d="M5 4H101V62H5Z M111 4H151V62H111Z M5 70H59V116H5Z M68 70H151V116H68Z" fill="#e6ecee" stroke="#e6ecee" stroke-linejoin="round" stroke-width="3"/>
+    </pattern>
+    <clipPath id="card"><rect width="472" height="280" rx="22"/></clipPath>
+    <g id="stop"><circle r="11" fill="#fff" stroke="#1651bd" stroke-width="5"/></g>
+    <g id="wheel"><circle r="18" fill="#112740"/><circle r="9" fill="#fdf8e8"/><circle r="4" fill="#667c91"/></g>
+  </defs>
+  <rect width="720" height="400" fill="url(#sky)"/>
+  <path d="M-30 368Q210 358 156 173T367 -32 M401 436Q730 221 689 80T787 -61 M-50 87L303 214L662 -14 M0 160L230 243L688 391 M84 -25L-20 261 M527 -22L735 146" stroke="#f6fdff" opacity=".22" stroke-width="3"/>
+  <g transform="translate(124 60) rotate(-5 236 140)" filter="url(#shadow)">
+    <g clip-path="url(#card)">
+      <rect width="472" height="280" fill="url(#blocks)"/>
+      <path d="M-42 252Q110 301 185 233T295 132T328 -55" stroke="#abdaff" stroke-width="35"/>
+      <path d="M-5 96L61 117L48 158L-3 142Z M360 -14L462 20L447 62L346 30Z M295 183L391 212L367 293L272 260Z M133 90L198 110L187 144L122 123Z" fill="#b6dfbf"/>
+      <path d="M-5 204H140Q155 204 155 189V150Q155 134 171 134H328Q343 134 343 119V91Q343 76 359 76H492" stroke="white" stroke-width="24"/>
+      <path d="M51 204H140Q155 204 155 189V150Q155 134 171 134H328Q343 134 343 119V91Q343 76 359 76H415" stroke="#205dda" stroke-width="9" stroke-linecap="round"/>
+      <use href="#stop" x="51" y="204"/><use href="#stop" x="155" y="172"/><use href="#stop" x="343" y="107"/><use href="#stop" x="415" y="76"/>
+      <circle cx="415" cy="76" r="5" fill="#205dda"/>
+    </g>
+    <rect x="3" y="3" width="466" height="274" rx="20" stroke="white" stroke-width="6"/>
+  </g>
+  <g transform="translate(365 182) rotate(-5)" filter="url(#shadow)">
+    <circle r="77" fill="#245fd9" fill-opacity=".13" stroke="#3874ed" stroke-width="2" stroke-dasharray="6 6"/>
+    <g stroke="#142b46" stroke-width="5.5" stroke-linejoin="round">
+      <path d="M-87 29V-37Q-87-53-71-53H37Q49-53 54-40L65-10L85-5Q93-3 93 8V29Z" fill="url(#yellow)"/>
+      <path d="M-73-37H13V-8H-73Z M28-37H45L56-8H28Z" fill="#c0ebff"/>
+      <path d="M-45-37V-8M-16-37V-8M-86 6H14M-86 17H14"/>
+      <rect x="-93" y="23" width="192" height="11" rx="5" fill="#fff2d3"/>
+      <path d="M83 8H93V19H83" fill="white" stroke-width="3"/>
+    </g>
+    <use href="#wheel" x="-53" y="32"/><use href="#wheel" x="57" y="32"/>
+  </g>
+  <g transform="translate(72 63) rotate(-5)" filter="url(#shadow)">
+    <rect width="190" height="59" rx="16" fill="#112942"/>
+    <circle cx="28" cy="29" r="8" fill="#54dfa1"/>
+    <text x="47" y="39" font-weight="700" font-size="28" letter-spacing="-1.2" fill="white">SmartBUS</text>
+  </g>
+  <g transform="translate(456 262) rotate(5)" filter="url(#shadow)">
+    <rect width="187" height="72" rx="17" fill="#fff"/>
+    <circle cx="37" cy="36" r="21" fill="#dbf6e6"/>
+    <path d="M27 35l7 7 13-14" stroke="#13865a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="70" y="30" font-weight="500" fill="#586775" font-size="15">BUS 07</text>
+    <text x="70" y="54" font-weight="700" fill="#142b46" font-size="21" letter-spacing="-.65">Boarded</text>
+  </g>
+</svg>

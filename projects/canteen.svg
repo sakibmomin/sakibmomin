@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" font-family="Helvetica Neue,Arial,sans-serif" fill="none">
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#ffd698"/><stop offset="1" stop-color="#ff995b"/></linearGradient>
+<filter id="shade" x="-50%" y="-50%" width="200%" height="200%"><feDropShadow dy="11" dx="2" stdDeviation="14" flood-color="#8c3f17" flood-opacity=".22"/></filter>
+<pattern id="tile" width="44" height="44" patternUnits="userSpaceOnUse" patternTransform="rotate(-14)"><path d="M0 0H22V44H44V22H0z" fill="#fff" opacity=".14"/></pattern>
+</defs>
+<rect width="720" height="400" fill="url(#bg)"/><rect width="720" height="400" fill="url(#tile)"/>
+<g transform="translate(123 55) rotate(-5 151 145)" filter="url(#shade)">
+<rect width="310" height="292" rx="22" fill="#fffaf1"/>
+<text x="24" y="42" font-size="24" font-weight="700" fill="#292218" letter-spacing="-1">Canteen Copilot</text>
+<path d="M258 29h26m-26 7h26" stroke="#282421" stroke-width="3"/>
+<rect x="21" y="61" width="268" height="151" rx="12" fill="#ffe5bb"/>
+<g transform="translate(155 138) rotate(-7)" stroke="#5c2916" stroke-width="4.5" stroke-linejoin="round">
+<path d="M-68 23H68Q65 53 42 53H-43Q-65 53-68 23Z" fill="#f5a431"/>
+<rect x="-74" y="5" width="148" height="26" rx="13" fill="#883816"/>
+<path d="M-69 2H70L30 23 1 9-33 15Z" fill="#ffdb4b"/>
+<path d="M-70-13Q-89-5-72 7Q-60 14-47 3Q-34-5-21 6Q-6 16 11 4Q27-6 43 4Q72 20 76-5L66-15Z" fill="#83ad3e"/>
+<path d="M-69-13C-69-79 69-79 69-13Q68-7 60-7H-60Q-69-7-69-13Z" fill="#fab442"/>
+<path d="m-40-30 5-3m18-11 5 3m14 13 5-2m17-12 5 4m9 14 5-2m-69 3 4 2" stroke="#fff2c9" stroke-linecap="round"/>
+</g>
+<text x="23" y="246" font-size="21" font-weight="600" fill="#241c13">Veg burger</text><text x="23" y="271" font-size="16" fill="#7e6554">Campus café</text>
+<circle cx="265" cy="251" r="22" fill="#ff642d"/><path d="M256 251h18m-9-9v18" stroke="white" stroke-width="3"/>
+</g>
+<g transform="translate(378 105) rotate(7 119 95)" filter="url(#shade)">
+<rect width="238" height="190" rx="19" fill="#fffdf6"/>
+<text x="22" y="37" font-weight="600" fill="#26221a" font-size="20">Order #042</text><path d="M20 56H218" stroke="#c8bcb2" stroke-width="2" stroke-dasharray="5 5"/>
+<g stroke="#348962" stroke-width="2.6"><path d="M32 84V155"/><circle cx="32" cy="82" r="9" fill="#348962"/><circle cx="32" cy="119" r="9" fill="#348962"/><circle cx="32" cy="156" r="9" fill="#348962"/></g>
+<path d="m28 82 3 3 5-6m-8 40 3 3 5-6m-8 40 3 3 5-6" stroke="white" stroke-width="2"/>
+<g fill="#60574f" font-size="17"><text x="55" y="88">Confirmed</text><text x="55" y="125">Preparing</text><text x="55" y="162" font-weight="600" fill="#20724d">Ready for pickup</text></g></g></svg>
