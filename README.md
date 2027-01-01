@@ -20,7 +20,7 @@ I’m **Mohammed Sakib Momin**, a Computer Science and Engineering student at An
 <h3>BizGuard AI</h3>
 <p>My team built a dashboard that explains financial risk with SHAP. On a synthetic test set, the model identified 71 of 86 businesses in distress. Try changing monthly spending to see how far the cash lasts.</p>
 <p><em>Python · scikit-learn · SHAP · FastAPI · React</em></p>
-<p><a href="https://sakib-project-demos.vercel.app/bizguard/"><strong>Runway demo</strong></a> · <a href="https://sakib-portfolio-v1.vercel.app/#bizguard">Case study</a> · <a href="https://github.com/sakibmomin/bizguard-ai">Source code</a></p>
+<p><a href="https://sakib-project-demos.vercel.app/bizguard/"><strong>Runway demo</strong></a> · <a href="https://sakib-portfolio-v1.vercel.app/#bizguard">Case study</a> · <a href="mailto:sakibmomin878@gmail.com?subject=Source%20access%20request%20for%20BizGuard%20AI&amp;body=Hi%20Sakib%2C%0D%0A%0D%0AI%E2%80%99d%20like%20to%20review%20the%20source%20code%20for%20BizGuard%20AI.%0D%0A%0D%0AMy%20GitHub%20username%20is%20%40_____%20and%20I%E2%80%99m%20interested%20in%20_____.%0D%0A%0D%0AThank%20you%21">Request source access</a></p>
 </td>
 </tr>
 <tr>
@@ -47,7 +47,7 @@ I’m **Mohammed Sakib Momin**, a Computer Science and Engineering student at An
 </tr>
 </table>
 
-Canteen Copilot and SmartBUS are private. To request a code review, include your GitHub username and the part of the project you’d like to see.
+All three project repositories are private. To request source access, include your GitHub username and the part of the project you’d like to see.
 
 ## Certificates and achievements
 
