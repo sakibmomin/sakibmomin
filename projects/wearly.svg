@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400">
+<title>WEARLY wardrobe with a violet T-shirt on a hanger</title>
+<defs>
+<radialGradient id="glow" cx=".73" cy=".3" r=".84"><stop stop-color="#594c91"/><stop offset=".5" stop-color="#261f48"/><stop offset="1" stop-color="#11101b"/></radialGradient>
+<linearGradient id="silk"><stop stop-color="#7263b9"/><stop offset=".17" stop-color="#b7a6ff"/><stop offset=".26" stop-color="#7969c5"/><stop offset=".44" stop-color="#a290ee"/><stop offset=".64" stop-color="#d1c9ff"/><stop offset=".78" stop-color="#9a88ea"/><stop offset=".88" stop-color="#6758ad"/><stop offset="1" stop-color="#b8aff0"/></linearGradient>
+<linearGradient id="bar" x2="0" y2="1"><stop stop-color="#fbfafe"/><stop offset=".48" stop-color="#9996b8"/><stop offset="1" stop-color="#30294c"/></linearGradient>
+<pattern id="knit" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 0L2 2L4 0" fill="none" stroke="#e3ddff" opacity=".25"/></pattern>
+<filter id="shadow" width="180%" height="180%" x="-40%" y="-30%"><feDropShadow dx="-10" dy="12" stdDeviation="12" flood-color="#0c0425" flood-opacity=".65"/></filter>
+<path id="tee" d="M-40 0Q0 32 40 0L112 26L157 100L96 133L79 99L84 275Q0 289 -84 275L-79 99L-96 133L-157 100L-112 26Z"/>
+</defs>
+<rect width="720" height="400" fill="url(#glow)"/>
+<path d="M-60 387Q143 357 272 140T611 -80M-40 419Q162 377 296 146T626 -60M-15 448Q203 389 322 154T636 -48" stroke="#b6a1ff" opacity=".14" fill="none"/>
+<g fill="#f6f3ff" font-family="Helvetica,Arial,sans-serif">
+<text x="53" y="143" font-size="14" letter-spacing="4" fill="#bcaffc">VIRTUAL TRY-ON</text>
+<text x="49" y="209" font-size="60" letter-spacing="-2.5" font-weight="700">WEARLY</text>
+<text x="53" y="245" font-size="19" fill="#d4cfe8">Your digital wardrobe</text>
+</g>
+<g transform="translate(54 279)"><rect width="41" height="10" rx="5" fill="#b29bff"/><rect x="49" width="41" height="10" rx="5" fill="#8473ba"/><rect x="98" width="41" height="10" rx="5" fill="#f3efff"/></g>
+<rect x="347" y="35" width="392" height="10" rx="5" fill="url(#bar)"/>
+<g transform="translate(510 90) rotate(5)" filter="url(#shadow)">
+<path d="M-19 -49C-19 -76 21 -73 19 -48C18 -34 0 -34 0 -22V-9" stroke="#ece8ff" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M-107 34L0 -9L107 34Z" stroke="#d89972" stroke-width="12" stroke-linejoin="round" fill="#463a73"/>
+<use href="#tee" fill="url(#silk)"/><use href="#tee" fill="url(#knit)"/>
+<path d="M-40 0Q0 48 40 0M-83 264Q0 278 83 264M-151 90L-94 122M151 90L94 122" stroke="#6653a6" fill="none" stroke-width="3"/>
+<path d="M-78 100L-56 62L-74 142M79 99L56 74L77 136M-79 242L-60 208L-64 244" fill="#3d2b80" opacity=".3"/>
+<text x="26" y="89" style="font:italic bold 32px Georgia,serif" fill="#3a286f">W</text>
+</g></svg>
