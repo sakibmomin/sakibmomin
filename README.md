@@ -45,9 +45,20 @@ I’m **Mohammed Sakib Momin**, a Computer Science and Engineering student at An
 <p><a href="https://smartbus-sakib.vercel.app/"><strong>Live pilot</strong></a> · <a href="https://sakib-portfolio-v1.vercel.app/#smartbus">Case study</a> · <a href="mailto:sakibmomin878@gmail.com?subject=Source%20access%20request%20for%20SmartBUS&amp;body=Hi%20Sakib%2C%0D%0A%0D%0AI%E2%80%99d%20like%20to%20review%20the%20source%20code%20for%20SmartBUS.%0D%0A%0D%0AMy%20GitHub%20username%20is%20%40_____%20and%20I%E2%80%99m%20interested%20in%20_____.%0D%0A%0D%0AThank%20you%21">Request source access</a></p>
 </td>
 </tr>
+<tr>
+<td width="31%" valign="middle">
+<a href="https://sakib-portfolio-v1.vercel.app/#wearly"><img width="100%" src="./projects/wearly.svg" alt="WEARLY virtual fitting room"></a>
+</td>
+<td valign="top">
+<h3>WEARLY</h3>
+<p>I built a virtual fitting room that turns front and back garment photos into outfit previews. The wardrobe stays in the browser, and users can compare garment widths with their saved measurements.</p>
+<p><em>React Native · Expo · TypeScript · Canvas · WebGL</em></p>
+<p><a href="https://wearly-sakib.vercel.app/"><strong>Try on an outfit</strong></a> · <a href="https://sakib-portfolio-v1.vercel.app/#wearly">Case study</a> · <a href="mailto:sakibmomin878@gmail.com?subject=Source%20access%20request%20for%20WEARLY">Request source access</a></p>
+</td>
+</tr>
 </table>
 
-All three project repositories are private. To request source access, include your GitHub username and the part of the project you’d like to see.
+All four project repositories are private. To request source access, include your GitHub username and the part of the project you’d like to see.
 
 ## Certificates and achievements
 
