@@ -47,6 +47,17 @@ I’m **Mohammed Sakib Momin**, a Computer Science and Engineering student at An
 </tr>
 <tr>
 <td width="31%" valign="middle">
+<a href="https://sakib-portfolio-v1.vercel.app/#mangenesis"><img width="100%" src="./projects/mangenesis.svg" alt="MANGENESIS mine planning case study"></a>
+</td>
+<td valign="top">
+<h3>MANGENESIS</h3>
+<p>This team prototype maps manganese drill sites and forecasts seven days of mine production. Try a simulated excavator breakdown and compare how much of a 2,200-tonne daily shortfall a spare loader and shorter truck routes could recover.</p>
+<p><em>React · Leaflet · Three.js · FastAPI · LightGBM</em></p>
+<p><a href="https://mangenesis.vercel.app/"><strong>Mine planning demo</strong></a> · <a href="https://sakib-portfolio-v1.vercel.app/#mangenesis">Case study</a> · <a href="mailto:sakibmomin878@gmail.com?subject=Source%20access%20request%20for%20MANGENESIS&amp;body=Hi%20Sakib%2C%0D%0A%0D%0AI%E2%80%99d%20like%20to%20review%20the%20source%20code%20for%20MANGENESIS.%0D%0A%0D%0AMy%20GitHub%20username%20is%20%40_____%20and%20I%E2%80%99m%20interested%20in%20_____.%0D%0A%0D%0AThank%20you!">Request source access</a></p>
+</td>
+</tr>
+<tr>
+<td width="31%" valign="middle">
 <a href="https://sakib-portfolio-v1.vercel.app/#wearly"><img width="100%" src="./projects/wearly.svg" alt="WEARLY virtual fitting room"></a>
 </td>
 <td valign="top">
@@ -58,7 +69,7 @@ I’m **Mohammed Sakib Momin**, a Computer Science and Engineering student at An
 </tr>
 </table>
 
-All four project repositories are private. To request source access, include your GitHub username and the part of the project you’d like to see.
+I keep my copies of these five projects in private repositories. To request source access, include your GitHub username and the part of the project you’d like to see.
 
 ## Certificates and achievements
 
