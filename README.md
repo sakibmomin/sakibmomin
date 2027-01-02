@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://sakib-portfolio-v1.vercel.app/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
-  <a href="https://sakib-portfolio-v1.vercel.app/resume.pdf"><strong>Résumé (PDF)</strong></a> &nbsp; · &nbsp;
+  <a href="https://sakib-portfolio-v1.vercel.app/api/portfolio?download=resume"><strong>Résumé (PDF)</strong></a> &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/mohammed-sakib-momin-09677432a"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
   <a href="mailto:sakibmomin878@gmail.com"><strong>Email me</strong></a>
 </p>
